@@ -4,11 +4,11 @@ Trabalho prático de Processamento de Linguagem Natural da UFES sobre previsão 
 
 # Processamento de Linguagem Natural em português
 
-**Universidade Federal do Espírito Santo (UFES) · Tópicos Especiais em Informática II · Trabalho Prático 2**
+**Universidade Federal do Espírito Santo (UFES) · Tópicos Especiais em Informática II · Trabalho Prático 2 · Etapa 1**
 
 Ao digitar `Eu gosto`, o modelo sugere `de | muito | do`. Ao acrescentar `de`, as sugestões passam a ser `comprar | fazer | ver`. Essa interação é o objetivo da primeira etapa do trabalho, que adapta o modelo de n-gramas desenvolvido em aula para prever a próxima palavra em português.
 
-A segunda etapa do trabalho propõe usar modelos de linguagem *instruct* e exemplos no prompt (*few-shot*) para extrair o número do processo, o nome do réu e a duração da pena em decisões judiciais. As instruções e os resultados abaixo correspondem à **Etapa 1**.
+As instruções e os resultados abaixo correspondem à **Etapa 1**.
 
 ## Executar no Google Colab
 
